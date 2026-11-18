@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "version": "0.3.0",
+      "date": "2026-11-17",
+      "title": "Loadouts, the sniper and a new feel",
+      "commit": "d9e2772d72a668b608b2a022b928a909697cd1dc",
+      "web_asset": "gnarcom-0.3.0-web.zip",
+      "sha256": "2aa4f8f3887884ba582c309c4cdf9f5ae943c9cdeb861be7678b4d001c98648a",
+      "highlights": [
+        "Loadouts: choose your primary, secondary, lethal and tactical on the operator screen. Every operator can carry anything, and each operator's choice is remembered.",
+        "New sniper rifle: an M40A5-style bolt-action rifle with a working 6x scope (mil-dot reticle, gentle sway, slower aim through the glass). One shot kills, and you work the bolt between shots.",
+        "Lethal and tactical equipment, used without putting your gun away (G and F, or R1 and L1 on a PS5 controller): frag grenades, Semtex that sticks to whatever it hits, claymores, C4 you set off with a detonator, smoke that bots can't see through, flashbangs that blind anyone facing them (you too), and Blair's golf club for one quick swing.",
+        "Six weapons redesigned to look like the real thing: the suppressed M4A1, a tan M4 carbine for the SEALs, the MP5SD (now suppressed), a bullpup shotgun with the magazine behind the grip, and the suppressed Glock 17 and 2011 (red dot and light). The M203 is now its own grenade launcher.",
+        "New movement: operators and bots walk, run, sprint, jump and stop with motion-captured animation, and the knees and legs bend naturally."
+      ]
+    },
+    {
       "version": "0.2.0",
       "date": "2026-11-07",
       "title": "The realistic overhaul",
