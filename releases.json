@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "version": "0.4.0",
+      "date": "2026-12-10",
+      "title": "Squads, smarter bots and new ways to move",
+      "commit": "4b308a485839029b30cbecd782245cb55962531b",
+      "web_asset": "gnarcom-0.4.0-web.zip",
+      "sha256": "439a767971ab7b0b4e0c0ddee95229a8f8456a2eb75a9e1474aea2013deb9019",
+      "highlights": [
+        "Play as the insurgents: pick a side on the main menu. Four insurgent operators (Drifter, The Elder, Wraith and Shepherd) with their own weapons and equipment, and a new short AK (AKS-74U).",
+        "Command your squad: hold X (D-pad up on a controller) for the command wheel: Follow, Move to, Hold, Cover me, Engage, Hold fire and Regroup.",
+        "Smarter bots: they take cover and fight from it, keep your head down with suppressing fire, investigate noises, flank you, run from grenades, throw the occasional well-timed frag or smoke, and call out what they see. Choose Recruit, Regular or Veteran for each side, or the bots of 0.3.",
+        "New ways to move: vault over barriers and climb onto crates and single containers, lean around corners (Q and E; leaning left moves the rifle to your left shoulder), go prone, crawl, roll and dive from a sprint.",
+        "New game modes: Demolition (carry the bomb, plant it, defend it or defuse it) and Extraction (grab the intel case and get it out), played in rounds with sides swapping each round, plus round-based team deathmatch with respawns off and spectating."
+      ]
+    },
+    {
       "version": "0.3.0",
       "date": "2026-11-17",
       "title": "Loadouts, the sniper and a new feel",
